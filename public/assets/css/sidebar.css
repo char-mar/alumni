@@ -1,0 +1,62 @@
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #ffffff;
+    padding: 25px 15px;
+    box-shadow: 2px 0 15px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+}
+
+.post-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #555;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.post-group i {
+    font-size: 20px;
+    width: 25px;
+    text-align: center;
+}
+
+.post-group p {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.post-group:hover {
+    background: #eaf2ff;
+    color: #1864ab;
+}
+
+.post-group.active {
+    background: #1864ab;
+    color: white;
+}
+
+.post-group.active:hover {
+    background: #0e3c67;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 70px;
+        padding: 20px 10px;
+    }
+
+    .post-group p {
+        display: none;
+    }
+
+    .post-group {
+        justify-content: center;
+    }
+}
